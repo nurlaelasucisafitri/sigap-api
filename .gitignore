@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+data/sigap.db
+data/sigap.db-shm
+data/sigap.db-wal
+data/*.bak
+*.log

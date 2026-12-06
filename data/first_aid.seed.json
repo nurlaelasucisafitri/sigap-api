@@ -1,0 +1,76 @@
+{
+  "note": "Isi panduan ini sementara dan perlu ditinjau tenaga kesehatan. Hubungi 112/119 untuk keadaan darurat.",
+  "guides": [
+    {
+      "keys": ["darah", "berdarah", "pendarahan", "luka"],
+      "topic": "Panduan Tanggap: Pendarahan",
+      "steps": [
+        { "title": "Amankan Lokasi & Minta Bantuan", "description": "Pastikan aman dari lalu lintas atau bahaya lain, lalu hubungi 112/119." },
+        { "title": "Tekan Kuat Titik Pendarahan", "description": "Tekan luka dengan kain bersih atau perban. Jangan dilepas; tambah lapisan jika darah tembus." },
+        { "title": "Baringkan & Pantau", "description": "Baringkan korban, jaga tetap hangat, dan pantau kesadarannya sampai bantuan datang." }
+      ]
+    },
+    {
+      "keys": ["cpr", "resusitasi", "henti jantung", "jantung berhenti"],
+      "topic": "Panduan Tanggap: Henti Jantung (CPR Dewasa)",
+      "steps": [
+        { "title": "Cek Respons & Panggil Bantuan", "description": "Pastikan aman, tepuk bahu dan panggil korban. Jika tidak merespons dan tidak bernapas normal, hubungi 112/119 atau minta orang lain menelepon." },
+        { "title": "Kompresi Dada", "description": "Letakkan kedua tangan di tengah dada, tekan sedalam sekitar 5-6 cm dengan kecepatan 100-120 kali per menit. Biarkan dada naik kembali sepenuhnya di antara tekanan." },
+        { "title": "Lanjutkan Sampai Bantuan Tiba", "description": "Jangan berhenti sampai korban bernapas atau petugas tiba. Gunakan AED jika tersedia dan ikuti petunjuknya." }
+      ]
+    },
+    {
+      "keys": ["tidak sadar", "tak sadar", "pingsan"],
+      "topic": "Panduan Tanggap: Korban Tidak Sadar",
+      "steps": [
+        { "title": "Cek Respons", "description": "Pastikan aman, panggil dan tepuk bahu korban. Jangan gerakkan leher jika dicurigai cedera." },
+        { "title": "Cek Napas", "description": "Dekatkan pipi ke hidung korban maksimal 10 detik. Jika tidak bernapas normal, hubungi 112/119 dan lakukan CPR jika terlatih." },
+        { "title": "Jaga Posisi", "description": "Jika bernapas dan tidak ada dugaan cedera leher, miringkan korban. Jangan beri makan atau minum." }
+      ]
+    },
+    {
+      "keys": ["terbakar", "luka bakar", "api panas"],
+      "topic": "Panduan Tanggap: Luka Bakar",
+      "steps": [
+        { "title": "Jauhkan dari Sumber Panas", "description": "Hentikan sumber panas dan lepaskan perhiasan atau pakaian di sekitar luka bila tidak menempel." },
+        { "title": "Aliri Air", "description": "Aliri air mengalir bersuhu biasa sekitar 20 menit. Jangan pakai es, odol, atau mentega." },
+        { "title": "Tutup Longgar", "description": "Tutup dengan kain bersih. Segera ke rumah sakit jika luka luas, di wajah, atau di tangan." }
+      ]
+    },
+    {
+      "keys": ["tersedak"],
+      "topic": "Panduan Tanggap: Tersedak (Dewasa)",
+      "steps": [
+        { "title": "Cek Batuk", "description": "Tanya apakah korban tersedak dan minta ia batuk kuat." },
+        { "title": "Tepukan & Hentakan", "description": "Jika tidak bisa batuk atau bicara: 5 tepukan punggung, lalu 5 hentakan perut, bergantian." },
+        { "title": "Jika Tidak Sadar", "description": "Hubungi 112/119 dan mulai CPR bila terlatih." }
+      ]
+    },
+    {
+      "keys": ["keracunan", "racun", "sengat"],
+      "topic": "Panduan Tanggap: Keracunan / Sengatan",
+      "steps": [
+        { "title": "Jauhkan dari Sumber & Hubungi Bantuan", "description": "Jauhkan korban dari zat atau hewan penyebab, lalu hubungi 112/119. Sebutkan zat atau hewan yang dicurigai." },
+        { "title": "Jangan Beri Apa Pun", "description": "Jangan memaksa korban muntah dan jangan memberi makan atau minum kecuali diarahkan petugas. Simpan kemasan zat untuk ditunjukkan." },
+        { "title": "Untuk Sengatan", "description": "Angkat sengat dengan menggesernya, cuci area dengan air bersih, dan kompres dingin. Segera cari bantuan jika muncul sesak napas atau bengkak di wajah dan bibir." }
+      ]
+    },
+    {
+      "keys": ["patah", "tulang"],
+      "topic": "Panduan Tanggap: Dugaan Patah Tulang",
+      "steps": [
+        { "title": "Jangan Diluruskan", "description": "Jangan menggerakkan atau meluruskan bagian yang cedera." },
+        { "title": "Imobilisasi", "description": "Topang area cedera dengan bidai sederhana atau bantalan." },
+        { "title": "Kompres & Bantuan", "description": "Kompres dingin berlapis kain dan hubungi 112/119." }
+      ]
+    }
+  ],
+  "default": {
+    "topic": "Panduan Tanggap Umum",
+    "steps": [
+      { "title": "Utamakan Keselamatan", "description": "Pastikan diri Anda dan korban aman dari bahaya." },
+      { "title": "Hubungi Bantuan", "description": "Hubungi 112/119 dan sebutkan lokasi dengan jelas." },
+      { "title": "Jangan Pindahkan Korban", "description": "Jangan memindahkan korban kecuali ada bahaya langsung." }
+    ]
+  }
+}
