@@ -6,6 +6,8 @@ const crypto = require('crypto');
 const db = require('./db');
 const { auth, requireAdmin } = require('./auth');
 const { ok, fail, normalizePhone, haversine, fmtId, parseId, timeAgo, fmtKm } = require('./helpers');
+// pcd
+const anonymize = require('./anonymize.cjs');
 
 const router = express.Router();
 const UPLOAD_DIR = path.resolve(process.env.UPLOAD_DIR || path.join(__dirname, '..', 'uploads'));
@@ -110,7 +112,7 @@ router.get('/emergency-services/nearest', auth, (req, res) => {
 });
 
 // ---------- Laporan ----------
-router.post('/reports', auth, upload.single('photo'), (req, res) => {
+router.post('/reports', auth, upload.single('photo'), anonymize, (req, res) => {
   const b = req.body || {};
   const drop = () => req.file && fs.unlink(req.file.path, () => {});
   const lat = parseFloat(b.latitude);
